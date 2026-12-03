@@ -173,7 +173,7 @@ export default function Pricing() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <a
-              href="/faq"
+              href={`${import.meta.env.BASE_URL}faq`}
               className="p-6 bg-zinc-900 border border-zinc-800 hover:border-blue-700 rounded-sm transition-colors focus:outline-none focus:ring-4 focus:ring-blue-400"
             >
               <h3 className="text-xl mb-2 text-blue-400">View FAQ</h3>
