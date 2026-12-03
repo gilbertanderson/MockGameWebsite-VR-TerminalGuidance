@@ -60,7 +60,8 @@ function AppRoutes() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    // BASE_URL is "/" on figma.site and "/terminalguidance/" when built into gilbertanderson.com.
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
       <AppRoutes />
     </BrowserRouter>
   );

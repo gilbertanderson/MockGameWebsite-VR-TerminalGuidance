@@ -229,7 +229,7 @@ export default function Roadmap() {
               Have a feature suggestion? Join our community and let us know!
             </p>
             <a
-              href="/contact"
+              href={`${import.meta.env.BASE_URL}contact`}
               className="inline-block px-8 py-3 bg-gradient-to-r from-blue-600 to-indigo-700 hover:from-orange-600 hover:to-orange-700 text-white rounded-sm transition-all focus:outline-none focus:ring-4 focus:ring-blue-400"
             >
               Share Your Ideas

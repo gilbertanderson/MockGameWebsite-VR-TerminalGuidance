@@ -263,7 +263,7 @@ export default function Gallery() {
             Screenshots can't capture the full immersion. Download Terminal Guidance and feel the precision of real flight.
           </p>
           <a
-            href="/pricing"
+            href={`${import.meta.env.BASE_URL}pricing`}
             className="inline-block px-8 py-4 bg-gradient-to-r from-orange-600 to-orange-700 hover:from-blue-600 hover:to-indigo-700 text-white rounded-sm transition-all text-lg focus:outline-none focus:ring-4 focus:ring-orange-400"
           >
             Get Early Access
